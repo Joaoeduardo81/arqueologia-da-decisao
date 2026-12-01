@@ -1,0 +1,30 @@
+# Arqueologia da decisão
+
+> Método e instruções para um assistente de IA reconstruir a lógica real de decisões de expansão (abrir, recusar ou fechar lojas, franquias e pontos) a partir de documentos de casos passados e da decisão final de cada um. Entrega um mapa de variáveis que realmente pesaram, regras implícitas, inconsistências, o papel do sistema de geomarketing atual e um comparativo de estrutura de dados. Em português do Brasil. Tudo roda no assistente do próprio usuário; não há servidor nem coleta de dados.
+
+Use quando o usuário enviar dossiês de ponto, planilhas de análise, PPTs de comitê ou relatórios de geomarketing e perguntar como a empresa decide, quais critérios pesam de verdade, o que se perderia ao trocar de sistema de geomarketing ou como formalizar as regras de expansão.
+
+## Instruções principais
+- [Skill (SKILL.md)](skill/arqueologia-da-decisao/SKILL.md): método completo em cinco passos (escavar, catalogar, contrastar, reconstruir, expor), princípios de evidência e formato da entrega.
+- [Instruções do assistente](instrucoes/instrucoes-do-assistente.md): versão compacta para GPT personalizado, Claude Projects e Gemini Gems.
+- [Prompt único](instrucoes/prompt-unico.md): versão para colar no início de uma conversa.
+- [Perguntas de seguimento](instrucoes/perguntas-de-seguimento.md): como continuar depois do diagnóstico.
+
+## Modelos de saída
+- [Inventário de casos](templates/01-inventario-de-casos.md)
+- [Mapa de variáveis de decisão](templates/02-mapa-de-variaveis.md)
+- [Regras implícitas](templates/03-regras-implicitas.md)
+- [Inconsistências](templates/04-inconsistencias.md)
+- [Uso do sistema de geomarketing](templates/05-uso-do-geomarketing.md)
+- [Comparativo de estrutura de dados](templates/06-comparativo-de-estrutura.md)
+- [Perguntas para o comitê](templates/07-perguntas-para-o-comite.md)
+
+## Referência
+- [Catálogo de variáveis de expansão](referencia/variaveis-de-expansao.md): vocabulário comum para nomear variáveis.
+- [Estrutura de referência de dados de geomarketing](referencia/estrutura-de-referencia.md): categorias de dados e recursos usadas no comparativo.
+
+## Contexto
+- [A tese](TESE.md): por que empresas ficam presas a sistemas de geomarketing e como a IA torna explícito o conhecimento tácito de decisão.
+
+## Optional
+- [Exemplo fictício: rede Farmavida](exemplo/README.md): 14 casos de entrada e o relatório esperado.
