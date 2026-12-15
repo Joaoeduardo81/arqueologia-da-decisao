@@ -1,0 +1,43 @@
+# Segredos e credenciais: nunca vão para o Git
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+service-account*.json
+.npmrc
+.netrc
+
+# Planilhas brutas e exportações (versione só os CSVs já tratados em dados/ ou exemplo/)
+*.xlsx
+*.xls
+*.xlsm
+*.ods
+*.numbers
+bruto/
+brutos/
+raw/
+export/
+exports/
+exportacoes/
+*.sqlite
+*.db
+*.sql
+*.dump
+
+# Rascunhos locais
+rascunho/
+rascunhos/
+*.local.md
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+__pycache__/
